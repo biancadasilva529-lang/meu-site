@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Best Cheap Products 2026</title>
+</head>
+<body>
+
+<h1>Top Cheap Products You Must Buy in 2026</h1>
+
+<div>
+  <h2>Wireless Earbuds</h2>
+  <p>Affordable, long battery life, great for daily use.</p>
+  <a href="#">Check Price</a>
+</div>
+
+<div>
+  <h2>Smart Watch Budget</h2>
+  <p>Tracks steps, heart rate and sleep.</p>
+  <a href="#">Check Price</a>
+</div>
+
+</body>
+</html>
